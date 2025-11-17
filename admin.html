@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Rotisserie Israel</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <h1 class="logo">Painel Administrativo</h1>
+    <p class="tagline">Gerencie os produtos do cardápio</p>
+  </header>
+
+  <main class="main-content">
+    <section class="admin-section">
+      <h2>Adicionar Novo Produto</h2>
+      <form id="product-form" class="product-form">
+        <input type="text" id="name" placeholder="Nome do produto" required>
+        <select id="category" required>
+          <option value="">Selecione a categoria</option>
+          <option value="caldos">Caldos</option>
+          <option value="carnes">Carnes</option>
+          <option value="massas">Massas</option>
+          <option value="acompanhamentos">Acompanhamentos</option>
+          <option value="sobremesas">Sobremesas</option>
+          <option value="bebidas">Bebidas</option>
+        </select>
+        <input type="number" id="price" step="0.01" placeholder="Preço (R$)" required>
+        <textarea id="description" rows="3" placeholder="Descrição detalhada do produto" required></textarea>
+        <input type="text" id="image" placeholder="URL da imagem (ou deixe vazio)">
+        <button type="submit" class="btn-order">Adicionar Produto</button>
+      </form>
+    </section>
+
+    <section class="admin-list">
+      <h2>Produtos Cadastrados</h2>
+      <div id="product-list" class="menu-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Rotisserie Israel | Painel Administrativo</p>
+  </footer>
+
+    <script src="script_admin.js"></script>
+
+</body>
+</html>
